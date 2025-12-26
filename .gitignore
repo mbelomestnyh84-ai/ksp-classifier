@@ -1,0 +1,48 @@
+# Виртуальное окружение
+ml_KSG/
+venv/
+env/
+ENV/
+
+# Файлы моделей (большие, не храним в Git)
+*.pkl
+*.pth
+*.h5
+*.model
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+
+# Временные файлы
+*.tmp
+*.temp
+
+# Конфигурационные файлы с чувствительными данными
+.env
+config.py
+secrets.py
+
+# Jupyter notebooks
+.ipynb_checkpoints
+
+# Операционные системы
+*.exe
+*.dll
+*.bin
